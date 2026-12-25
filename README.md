@@ -183,3 +183,13 @@ Through this exercise, I developed a better understanding of how Excel can evalu
 
 I am continuing to practise these functions to improve my Excel and data analysis skills.
 
+ ## My learning journey
+| Tool | purpose | status |
+| ----- |  ---- |  ---- |
+| Exel | Data Analytics | started |
+| SQL | Data base Querying | Not started |
+| PowerBI | Create report | Not started |
+| Python | Data Analysis | Not started |
+
+
+
