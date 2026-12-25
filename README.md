@@ -194,4 +194,9 @@ I am continuing to practise these functions to improve my Excel and data analysi
 | Python | Data Analysis | Not started |
 
 
+## Contact me
+[My Gmail](mailto:yusufmaknun885@gmail.com)
+
+
+
 
