@@ -175,7 +175,7 @@ This section contains my actual Excel assignment completed during my data analys
 
 **Assignment workbook:** 
 
-![
+![if function task](if function task.xlsx)
 
 The workbook contains my practical exercises and demonstrates how I applied the functions to spreadsheet data.
 
