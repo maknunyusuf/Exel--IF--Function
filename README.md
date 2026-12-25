@@ -173,7 +173,9 @@ This section contains my actual Excel assignment completed during my data analys
 
 **Topics covered:** IF statements and conditional functions.
 
-**Assignment workbook:** `IF-Statements-Task.xlsx`
+**Assignment workbook:** 
+
+![
 
 The workbook contains my practical exercises and demonstrates how I applied the functions to spreadsheet data.
 
